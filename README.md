@@ -1,4 +1,3 @@
-# dz-3
 import inspect
 import color
 from colorama import init
